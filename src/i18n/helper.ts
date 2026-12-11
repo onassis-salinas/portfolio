@@ -60,6 +60,10 @@ const ui = {
     es: "Shooter 2D hecho en vanilla JavaScript, pesa solo ~14kb (4.5kb gzipped), hecho desde 0 con geometría y trigonometría.",
     en: "2D shooting game made in vanilla JavaScript, weighs only ~14kb (4.5kb gzipped), made from scratch with geometry and trigonometry.",
   },
+  description_norocode: {
+    es: "Agencia de software dedicada a la creación de páginas web para organizaciones de impacto social.",
+    en: "Software agency dedicated to creating web pages for social impact organizations.",
+  },
   headTitle: {
     es: "Onassis Salinas",
     en: "Onassis Salinas",

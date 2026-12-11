@@ -14,7 +14,7 @@ const { locale } = Astro.props;
   </section>
 
   <section>
-    <H2 text={t(locale, "products")} id="products" count={2} />
+    <H2 text={t(locale, "products")} id="products" count={3} />
 
     <div class="grid gap-8">
       <Project
@@ -26,6 +26,11 @@ const { locale } = Astro.props;
         title="Capucare"
         href={`https://capucare.com/${locale}`}
         text={t(locale, "description_capucare")}
+      />
+      <Project
+        title="Norocode"
+        href={`https://norocode.com`}
+        text={t(locale, "description_norocode")}
       />
     </div>
   </section>
